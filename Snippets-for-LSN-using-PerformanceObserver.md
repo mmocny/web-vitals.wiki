@@ -101,7 +101,7 @@
       entries.push(entry);
       curr += entry.value;
       max = Math.max(max, curr);
-      console.log('Current MAX-sliding-1s value:', max, entry);
+      console.log('Current MAX-sliding-300ms value:', max, entry);
     }
   }).observe({type: 'layout-shift', buffered: true});
 }
